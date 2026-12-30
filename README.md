@@ -44,6 +44,7 @@
 - [KSeFka](https://ksefka.com) - Desktopowa aplikacja (Windows, macOS, Linux) do fakturowania z pełną integracją KSeF, generowaniem PDF i lokalnym przechowywaniem danych. Darmowy.
 - [Ksefi](https://www.ksefi.com.pl) - Webowy generator faktur ustrukturyzowanych XML FA(3) wspomagany przez AI, działający bez rejestracji. Darmowy.
 - [OpenKSeF](https://github.com/open-ksef/open-ksef) - Aplikacja webowa i mobilna do automatycznej synchronizacji faktur z KSeF, powiadamiania o nowych dokumentach i zarządzania fakturami zakupowymi; przeznaczona do samodzielnego hostowania. Source-available (Elastic License 2.0).
+- [Dukaton](https://dukaton.pl/ksef) - Program na Windows do wystawiania faktur, automatycznego pobierania faktur zakupowych z KSeF i zapisywania UPO w lokalnej bazie. Płatny.
 
 ## Narzędzia dla programistów
 

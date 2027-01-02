@@ -81,7 +81,7 @@ npx @ksefuj/validator faktura.xml
 
 - [Pytania i odpowiedzi KSeF 2.0](https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20) - Oficjalne FAQ Ministerstwa Finansów dotyczące KSeF 2.0 — obowiązki, terminy, wyjątki i przypadki szczególne.
 - [Podręczniki i pliki do pobrania KSeF 2.0](https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20) - Podręczniki MF, broszury informacyjne struktur FA(3) i FA_RR(1) oraz przykładowe pliki XML.
-- [Materiały multimedialne KSeF 2.0](https://ksef.podatki.gov.pl/materialy-multimedialne-ksef-20) - Filmy instruktażowe, podcast i ulotki „krok po kroku” przygotowane przez MF.
+- [Materiały multimedialne KSeF 2.0](https://ksef.podatki.gov.pl/materialy-multimedialne-ksef-20) - Filmy instruktażowe, podcast i ulotki krok po kroku przygotowane przez MF.
 
 ## Contributing
 

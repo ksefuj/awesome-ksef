@@ -46,6 +46,7 @@
 - [OpenKSeF](https://github.com/open-ksef/open-ksef) - Aplikacja webowa i mobilna do automatycznej synchronizacji faktur z KSeF, powiadamiania o nowych dokumentach i zarządzania fakturami zakupowymi; przeznaczona do samodzielnego hostowania. Source-available (Elastic License 2.0).
 - [Firmowid](https://firmowid.pl) - Webowy program do faktur dla małych firm usługowych z wysyłką i pobieraniem faktur z KSeF, automatycznym parowaniem przelewów z bankiem i ewidencją czasu pracy; można go też uruchomić na własnym serwerze. Open source (AGPL-3.0), plan darmowy bez limitu faktur.
 - [Bookeper](https://www.bookeper.pl/ksef-automatycznie) - Program dla JDG do pobierania faktur zakupowych z KSeF i wysyłania faktur sprzedaży po zatwierdzeniu przez użytkownika. Plan samodzielny kosztuje 50 zł netto miesięcznie po pierwszym bezpłatnym miesiącu rozliczeniowym. Płatny.
+- [Dukaton](https://dukaton.pl/ksef) - Program na Windows do wystawiania faktur, automatycznego pobierania faktur zakupowych z KSeF i zapisywania UPO w lokalnej bazie. Płatny.
 
 ## Narzędzia dla programistów
 

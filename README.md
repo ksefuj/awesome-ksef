@@ -37,6 +37,7 @@
 - [KSeF Assistant](https://ksefu.pl) - Lokalny walidator XML z weryfikacją reguł biznesowych, sprawdzaniem NIP/IBAN i generowaniem raportów PDF. Freemium (10 walidacji miesięcznie za darmo).
 - [KSeF Guard](https://www.ksefguard.pl) - Walidator FA(3) offline (aplikacja desktopowa dla Windows oraz CLI) weryfikujący zgodność z XSD oraz 128 regułami biznesowymi przed wysłaniem do KSeF. Freemium (10 plików dziennie za darmo).
 - [XSDHub Walidator KSeF](https://xsdhub.com/pl/walidator-ksef) - Walidator FA(3), który sprawdza układ pliku i wskazuje błędne pola, a także sumę kontrolną NIP i kwoty zwykłej faktury; plik jest wysyłany na serwer i usuwany po sprawdzeniu. Freemium.
+- [aiDoks KSeF FA(3) Validator](https://aidoks.eu/pl/ksef-fa3-validator) - Walidator FA(3) online sprawdzający zgodność z oficjalnym schematem XSD Ministerstwa Finansów oraz sumy kontrolne NIP i wskazujący błędy z dokładną lokalizacją w XML; plik jest wysyłany na serwer i nie jest przechowywany. Freemium (8 walidacji miesięcznie bez konta, 10 z darmowym kontem).
 
 ## Oprogramowanie do fakturowania
 

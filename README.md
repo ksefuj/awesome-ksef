@@ -44,6 +44,7 @@
 - [KSeFka](https://ksefka.com) - Desktopowa aplikacja (Windows, macOS, Linux) do fakturowania z pełną integracją KSeF, generowaniem PDF i lokalnym przechowywaniem danych. Darmowy.
 - [Ksefi](https://www.ksefi.com.pl) - Webowy generator faktur ustrukturyzowanych XML FA(3) wspomagany przez AI, działający bez rejestracji. Darmowy.
 - [OpenKSeF](https://github.com/open-ksef/open-ksef) - Aplikacja webowa i mobilna do automatycznej synchronizacji faktur z KSeF, powiadamiania o nowych dokumentach i zarządzania fakturami zakupowymi; przeznaczona do samodzielnego hostowania. Source-available (Elastic License 2.0).
+- [Bookeper](https://www.bookeper.pl/ksef-automatycznie) - Program dla JDG do pobierania faktur zakupowych z KSeF i wysyłania faktur sprzedaży po zatwierdzeniu przez użytkownika. Plan samodzielny kosztuje 50 zł netto miesięcznie po pierwszym bezpłatnym miesiącu rozliczeniowym. Płatny.
 
 ## Narzędzia dla programistów
 

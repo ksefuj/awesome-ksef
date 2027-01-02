@@ -21,7 +21,7 @@
 
 - [Aplikacja Podatnika KSeF 2.0](https://ap.ksef.mf.gov.pl) - Oficjalna webowa aplikacja Ministerstwa Finansów do wystawiania, odbierania i przeglądania faktur ustrukturyzowanych FA(3).
 - [Aplikacja mobilna KSeF 2.0 (Android)](https://play.google.com/store/apps/details?id=pl.gov.mf.ksef) - Oficjalna aplikacja mobilna MF dla systemu Android do obsługi KSeF 2.0.
-- [Aplikacja mobilna KSeF 2.0 (iOS)](https://apps.apple.com/app/id6478391157) - Oficjalna aplikacja mobilna MF dla systemu iOS do obsługi KSeF 2.0.
+- [Aplikacja mobilna KSeF 2.0 (iOS)](https://apps.apple.com/pl/app/id6478391157) - Oficjalna aplikacja mobilna MF dla systemu iOS do obsługi KSeF 2.0.
 - [e-mikrofirma](https://e-mikrofirma.mf.gov.pl) - Oficjalna aplikacja MF dla mikroprzedsiębiorców i JDG, umożliwiająca wystawianie faktur w KSeF, ewidencję VAT i wysyłkę JPK.
 - [Środowisko testowe KSeF 2.0](https://ap-test.ksef.mf.gov.pl) - Testowa wersja Aplikacji Podatnika KSeF 2.0 do weryfikacji integracji przed wdrożeniem produkcyjnym.
 - [Portal dokumentacji KSeF](https://ksef.podatki.gov.pl) - Oficjalny portal MF z dokumentacją, instrukcjami, materiałami szkoleniowymi i odpowiedziami na pytania dotyczące KSeF 2.0.
@@ -33,7 +33,6 @@
 - [ksefwalidator.pl](https://ksefwalidator.pl) - Przeglądarkowy walidator XML FA(3) działający po stronie klienta; sprawdza zgodność z XSD, poprawność NIP oraz status podatnika na Białej Liście. Darmowy.
 - [naprawksef.pl](https://naprawksef.pl) - Walidator FA(3)/FA(2) z unikalną funkcją automatycznej naprawy najczęstszych błędów w strukturze XML faktury. Freemium (3 walidacje dziennie za darmo).
 - [Sorgera KSeF Validator](https://services.sorgera.com/ksef/validator) - Walidator FA(3) klasy enterprise z podświetlaniem błędów na poziomie linii XML i zaawansowanymi komunikatami diagnostycznymi. Darmowy.
-- [fa3.site](https://fa3.site) - Przeglądarkowy walidator FA(3) z podglądem wizualizacji faktury, zbudowany w React. Darmowy.
 - [KSeF Assistant](https://ksefu.pl) - Lokalny walidator XML z weryfikacją reguł biznesowych, sprawdzaniem NIP/IBAN i generowaniem raportów PDF. Freemium (10 walidacji miesięcznie za darmo).
 - [KSeF Guard](https://www.ksefguard.pl) - Walidator FA(3) offline (aplikacja desktopowa dla Windows oraz CLI) weryfikujący zgodność z XSD oraz 128 regułami biznesowymi przed wysłaniem do KSeF. Freemium (10 plików dziennie za darmo).
 - [XSDHub Walidator KSeF](https://xsdhub.com/pl/walidator-ksef) - Walidator FA(3), który sprawdza układ pliku i wskazuje błędne pola, a także sumę kontrolną NIP i kwoty zwykłej faktury; plik jest wysyłany na serwer i usuwany po sprawdzeniu. Freemium.
@@ -47,7 +46,7 @@
 - [Ksefi](https://www.ksefi.com.pl) - Webowy generator faktur ustrukturyzowanych XML FA(3) wspomagany przez AI, działający bez rejestracji. Darmowy.
 - [OpenKSeF](https://github.com/open-ksef/open-ksef) - Aplikacja webowa i mobilna do automatycznej synchronizacji faktur z KSeF, powiadamiania o nowych dokumentach i zarządzania fakturami zakupowymi; przeznaczona do samodzielnego hostowania. Source-available (Elastic License 2.0).
 - [Firmowid](https://firmowid.pl) - Webowy program do faktur dla małych firm usługowych z wysyłką i pobieraniem faktur z KSeF, automatycznym parowaniem przelewów z bankiem i ewidencją czasu pracy; można go też uruchomić na własnym serwerze. Open source (AGPL-3.0), plan darmowy bez limitu faktur.
-- [Bookeper](https://www.bookeper.pl/ksef-automatycznie) - Program dla JDG do pobierania faktur zakupowych z KSeF i wysyłania faktur sprzedaży po zatwierdzeniu przez użytkownika. Plan samodzielny kosztuje 50 zł netto miesięcznie po pierwszym bezpłatnym miesiącu rozliczeniowym. Płatny.
+- [Bookeper](https://www.bookeper.pl/ksef-automatycznie) - Program dla JDG do pobierania faktur zakupowych z KSeF i wysyłania faktur sprzedaży po zatwierdzeniu przez użytkownika. Płatny (50 zł netto miesięcznie, pierwszy miesiąc za darmo).
 - [Dukaton](https://dukaton.pl/ksef) - Program na Windows do wystawiania faktur, automatycznego pobierania faktur zakupowych z KSeF i zapisywania UPO w lokalnej bazie. Płatny.
 
 ## Narzędzia dla programistów
@@ -81,7 +80,8 @@ npx @ksefuj/validator faktura.xml
 ## Zasoby edukacyjne
 
 - [Pytania i odpowiedzi KSeF 2.0](https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20) - Oficjalne FAQ Ministerstwa Finansów dotyczące KSeF 2.0 — obowiązki, terminy, wyjątki i przypadki szczególne.
-- [Portal KSeF — materiały szkoleniowe](https://ksef.podatki.gov.pl/materialy-szkoleniowe-ksef-20) - Instrukcje obsługi, nagrania webinarów i prezentacje przygotowane przez MF dla podatników i integratorów.
+- [Podręczniki i pliki do pobrania KSeF 2.0](https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20) - Podręczniki MF, broszury informacyjne struktur FA(3) i FA_RR(1) oraz przykładowe pliki XML.
+- [Materiały multimedialne KSeF 2.0](https://ksef.podatki.gov.pl/materialy-multimedialne-ksef-20) - Filmy instruktażowe, podcast i ulotki krok po kroku przygotowane przez MF.
 
 ## Contributing
 
